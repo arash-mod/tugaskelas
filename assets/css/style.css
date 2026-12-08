@@ -1,0 +1,23 @@
+body {
+    background-color: #f8f9fa;
+}
+.text-pemasukan { color: #198754; font-weight: 600; }
+.text-pengeluaran { color: #dc3545; font-weight: 600; }
+
+@media print {
+    .navbar, .no-print {
+        display: none !important;
+    }
+    body {
+        background: #fff !important;
+    }
+    .container {
+        max-width: 100% !important;
+    }
+    thead.table-dark th {
+        background-color: #212529 !important;
+        color: #fff !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}
